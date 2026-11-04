@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+SECONDS=0
+echo "Checking static-site preview toolchain..."
+if ! command -v python3 >/dev/null 2>&1; then
+  sudo apt-get update
+  sudo apt-get install -y python3
+fi
+python3 -c 'import http.server'
+python3 --version
+echo "Setup completed in ${SECONDS}s; no package dependencies or build step required."

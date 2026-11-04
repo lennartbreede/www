@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# No authentication or backing services need restoring for this static site.
+python3 -c 'import http.server'
+echo "Static-site preview toolchain ready."
