@@ -1,128 +1,123 @@
 @font-face {
-  font-family: "IBM Plex Mono";
-  src: url("fonts/IBMPlexMono-Regular.woff2") format("woff2");
-  font-style: normal;
+  font-family: "Geist Serif";
+  src: url("https://cdn.jsdelivr.net/npm/geist@1.9.1/dist/fonts/geist-serif/GeistSerifVF.woff2") format("woff2");
   font-weight: 400;
+  font-style: normal;
   font-display: swap;
 }
-
 @font-face {
-  font-family: "IBM Plex Mono";
-  src: url("fonts/IBMPlexMono-Medium.woff2") format("woff2");
-  font-style: normal;
+  font-family: "Geist Pixel";
+  src: url("https://cdn.jsdelivr.net/npm/geist@1.9.1/dist/fonts/geist-pixel/GeistPixel-Square.woff2") format("woff2");
   font-weight: 500;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Space Grotesk";
-  src: url("fonts/SpaceGrotesk.woff2") format("woff2");
   font-style: normal;
-  font-weight: 300 700;
   font-display: swap;
 }
-
 :root {
+  --bg: #fdfdfc;
+  --fg: #1f1f1e;
+  --muted: #6b6b68;
+  --link: #7d3b22;
+  --underline: #c9c9c4;
+  --link-underline: #e0c4b8;
+  --accent: #b4441f;
   color-scheme: light dark;
-  --bg: #fff;
-  --fg: #000;
 }
-
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #000;
-    --fg: #fff;
+    --bg: #161615;
+    --fg: #e6e6e3;
+    --muted: #9a9a95;
+    --link: #e3b8a4;
+    --underline: #4a4a47;
+    --link-underline: #5e4238;
+    --accent: #f0875f;
   }
 }
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-html {
-  background: var(--bg);
-  color: var(--fg);
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 16px;
-  text-transform: uppercase;
-}
-
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
 body {
-  min-height: 100vh;
+  margin: 0;
   background: var(--bg);
   color: var(--fg);
+  font: 18px/1.65 "Geist Serif", Georgia, "Times New Roman", serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
-
-.page {
-  width: min(1216px, calc(100% - 4rem));
-  margin: clamp(3rem, 8vw, 7rem) auto;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: start;
-  gap: clamp(4rem, 6vw, 6rem);
-  font-size: clamp(1rem, 1.25vw, 1.125rem);
-  line-height: 1.5;
-}
-
-aside,
 main {
-  display: grid;
-  gap: 2.25rem;
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: 5rem 1.25rem 3rem;
 }
-
-h1,
-dt {
-  font: inherit;
+h1 {
+  font: 500 2rem/1.1 "Geist Pixel", "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: 0;
+  margin: 0 0 2rem;
 }
-
-nav {
-  display: grid;
-  justify-items: start;
-}
-
-dl dd {
-  margin-left: 1ch;
-}
-
+p { margin: 0 0 1.25rem; }
 a {
-  color: inherit;
+  color: var(--link);
   text-decoration: underline;
-  text-decoration-color: transparent;
-  text-underline-offset: 0.16em;
-  transition: text-decoration-color 150ms ease;
+  text-decoration-color: var(--link-underline);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  transition: text-decoration-color .15s, color .15s;
 }
-
-a:hover,
-a:focus-visible {
+a:hover, a:focus-visible {
+  color: var(--accent);
   text-decoration-color: currentColor;
 }
-
-a:focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: 3px;
+em { font-style: italic; }
+.socials {
+  list-style: none;
+  margin: 0 -0.375rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.125rem;
 }
-
-@media (max-width: 780px) {
-  .page {
-    width: min(100% - 3rem, 40rem);
-    margin: 3rem auto 5rem;
-    grid-template-columns: 1fr;
-    gap: 3.5rem;
-  }
-
-  aside {
-    gap: 1.75rem;
-  }
-
-  main {
-    gap: 2rem;
-  }
+.socials a {
+  display: flex;
+  padding: 0.375rem;
+  color: var(--muted);
+  border-radius: 6px;
+  transition: color .15s;
+}
+.socials a:hover, .socials a:focus-visible {
+  color: var(--accent);
+}
+.socials a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+.socials svg {
+  width: 0.9375rem;
+  height: 0.9375rem;
+  fill: currentColor;
+}
+footer {
+  margin-top: 3.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--underline);
+  color: var(--muted);
+  font: 0.8rem/1.5 "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: -0.01em;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  h1 { font-size: 1.75rem; }
+  main { padding-top: 3rem; }
+  footer { flex-direction: column-reverse; align-items: flex-start; }
+  .socials { margin: 0 0 0 -0.375rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  a {
+  a,
+  .socials a {
     transition: none;
   }
 }

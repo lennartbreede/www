@@ -1,0 +1,15 @@
+services:
+  static-site:
+    command: |
+      set -eu
+      docroot="$(mktemp -d)"
+      trap 'rm -rf "$docroot"' EXIT
+      install -m 0644 index.html style.css "$docroot/"
+      install -d -m 0755 "$docroot/fonts"
+      install -m 0644 fonts/*.woff2 fonts/*.txt "$docroot/fonts/"
+      cd "$docroot"
+      python3 -m http.server "$PORT" --bind 127.0.0.1
+    health: /
+    portal:
+      title: Lennart Breede
+      description: Personal website
