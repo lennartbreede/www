@@ -61,6 +61,7 @@ h1 {
   height: 1.5em;
   object-fit: contain;
   flex: none;
+  transform: scale(2);
 }
 p { margin: 0 0 1.25rem; }
 a {
