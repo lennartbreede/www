@@ -4,17 +4,17 @@ Personal website for Lennart Breede.
 
 ## Color palette
 
-The site adapts to the visitor's system color scheme. The palette is defined in [`style.css`](style.css).
+The site uses [Flexoki](https://stephango.com/flexoki) by Steph Ango (MIT licensed) and adapts to the visitor's system color scheme. The palette is defined in [`style.css`](style.css). Links match the body text and are underlined, turning cyan on hover and keyboard focus.
 
 | Use | Light mode | Dark mode |
 | --- | --- | --- |
-| Page background | `#fdfdfc` | `#161615` |
-| Primary text | `#1f1f1e` | `#e6e6e3` |
-| Muted text | `#6b6b68` | `#9a9a95` |
-| Link text | `#7d3b22` | `#e3b8a4` |
-| Divider and neutral underline | `#c9c9c4` | `#4a4a47` |
-| Link underline | `#e0c4b8` | `#5e4238` |
-| Hover and focus accent | `#b4441f` | `#f0875f` |
+| Page background | `#fffcf0` | `#100f0f` |
+| Primary text | `#100f0f` | `#cecdc3` |
+| Muted text | `#6f6e69` | `#878580` |
+| Link text | `#100f0f` | `#cecdc3` |
+| Divider | `#e6e4d9` | `#282726` |
+| Link underline | `#100f0f` | `#cecdc3` |
+| Hover and focus accent | `#24837b` | `#3aa99f` |
 
 ### Logo
 
