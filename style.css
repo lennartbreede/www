@@ -57,7 +57,8 @@ h1 {
 .logo {
   width: 1.5em;
   height: 1.5em;
-  object-fit: contain;
+  background-color: currentColor;
+  mask: url("assets/brand/logo-black.png") center / contain no-repeat;
   flex: none;
 }
 p { margin: 0 0 1.25rem; }

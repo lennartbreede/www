@@ -18,7 +18,7 @@ The site uses [Flexoki](https://stephango.com/flexoki) by Steph Ango (MIT licens
 
 ### Logo
 
-The hand-drawn logo uses red `#903838`. Its color variants live in `assets/brand/`:
+The hand-drawn logo uses `logo-black.png` as a CSS alpha mask and inherits the heading's text color: ink `#100f0f` in light mode and warm light gray `#cecdc3` in dark mode. Its original color variants remain in `assets/brand/`:
 
 - `logo-red.png`
 - `logo-black.png`
