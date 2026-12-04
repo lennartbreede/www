@@ -2,19 +2,23 @@
 
 Personal website for Lennart Breede.
 
+## Typography
+
+Geist Serif is self-hosted in [`fonts/GeistSerifVF.woff2`](fonts/GeistSerifVF.woff2), sourced unchanged from the [`geist` 1.9.1 package](https://www.npmjs.com/package/geist/v/1.9.1). Its SIL Open Font License and copyright notice are included in [`fonts/Geist-OFL.txt`](fonts/Geist-OFL.txt).
+
 ## Color palette
 
-The site uses [Flexoki](https://stephango.com/flexoki) by Steph Ango (MIT licensed) and adapts to the visitor's system color scheme. The palette is defined in [`style.css`](style.css). Links match the body text and are underlined, turning cyan on hover and keyboard focus.
+The site uses [Flexoki](https://stephango.com/flexoki) by Steph Ango (MIT licensed) and adapts to the visitor's system color scheme. The palette is defined in [`style.css`](style.css). Bio links match the muted prose and are underlined at rest. Hover and keyboard focus turn them cyan and thicken the underline. Social icons stay muted until hovered or focused, and keyboard focus has a cyan outline.
 
 | Use | Light mode | Dark mode |
 | --- | --- | --- |
 | Page background | `#fffcf0` | `#100f0f` |
 | Primary text | `#100f0f` | `#cecdc3` |
 | Muted text | `#6f6e69` | `#878580` |
-| Link text | `#100f0f` | `#cecdc3` |
-| Divider | `#e6e4d9` | `#282726` |
-| Link underline | `#100f0f` | `#cecdc3` |
-| Hover and focus accent | `#24837b` | `#3aa99f` |
+| Link text and underline | `#6f6e69` | `#878580` |
+| Link hover and focus text | `#164f4a` | `#5abdac` |
+| Keyboard focus outline | `#164f4a` | `#5abdac` |
+| Social hover and focus background | `#f2f0e5` | `#1c1b1a` |
 
 ### Logo
 
