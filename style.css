@@ -9,8 +9,8 @@
   --bg: #fffcf0;
   --fg: #100f0f;
   --muted: #6f6e69;
-  --link: #bc5215;
-  --link-hover: #9d4310;
+  --link: var(--muted);
+  --link-hover: #bc5215;
   --social: #6f6e69;
   --hover: #f2f0e5;
   color-scheme: light dark;
@@ -20,8 +20,7 @@
     --bg: #100f0f;
     --fg: #cecdc3;
     --muted: #9f9d96;
-    --link: #da702c;
-    --link-hover: #ec8b49;
+    --link-hover: #da702c;
     --social: #878580;
     --hover: #1c1b1a;
   }
