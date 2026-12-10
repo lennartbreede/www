@@ -8,16 +8,16 @@ Geist Serif is self-hosted in [`fonts/GeistSerifVF.woff2`](fonts/GeistSerifVF.wo
 
 ## Color palette
 
-The site uses [Flexoki](https://stephango.com/flexoki) by Steph Ango (MIT licensed) and adapts to the visitor's system color scheme. The palette is defined in [`style.css`](style.css). Bio links match the muted prose and are underlined at rest. Hover and keyboard focus turn them cyan and thicken the underline. Social icons stay muted until hovered or focused, and keyboard focus has a cyan outline.
+The site uses [Flexoki](https://stephango.com/flexoki) by Steph Ango (MIT licensed) and adapts to the visitor's system color scheme. The palette is defined in [`style.css`](style.css). Bio links are orange and underlined at rest. Hover and keyboard focus shift them one orange step (darker in light mode, lighter in dark mode) and thicken the underline. Social icons stay muted until hovered or focused, and keyboard focus has an orange outline.
 
 | Use | Light mode | Dark mode |
 | --- | --- | --- |
 | Page background | `#fffcf0` | `#100f0f` |
 | Primary text | `#100f0f` | `#cecdc3` |
-| Muted text | `#6f6e69` | `#878580` |
-| Link text and underline | `#6f6e69` | `#878580` |
-| Link hover and focus text | `#164f4a` | `#5abdac` |
-| Keyboard focus outline | `#164f4a` | `#5abdac` |
+| Muted text | `#878580` | `#9f9d96` |
+| Link text and underline | `#bc5215` | `#da702c` |
+| Link hover and focus text | `#9d4310` | `#ec8b49` |
+| Keyboard focus outline | `#9d4310` | `#ec8b49` |
 | Social hover and focus background | `#f2f0e5` | `#1c1b1a` |
 
 ### Logo

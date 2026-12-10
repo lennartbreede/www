@@ -8,9 +8,9 @@
 :root {
   --bg: #fffcf0;
   --fg: #100f0f;
-  --muted: #6f6e69;
-  --link: var(--muted);
-  --link-hover: #164f4a;
+  --muted: #878580;
+  --link: #bc5215;
+  --link-hover: #9d4310;
   --social: #6f6e69;
   --hover: #f2f0e5;
   color-scheme: light dark;
@@ -19,8 +19,9 @@
   :root {
     --bg: #100f0f;
     --fg: #cecdc3;
-    --muted: #878580;
-    --link-hover: #5abdac;
+    --muted: #9f9d96;
+    --link: #da702c;
+    --link-hover: #ec8b49;
     --social: #878580;
     --hover: #1c1b1a;
   }
