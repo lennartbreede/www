@@ -14,7 +14,7 @@ The site uses [Flexoki](https://stephango.com/flexoki) by Steph Ango (MIT licens
 | --- | --- | --- |
 | Page background | `#fffcf0` | `#100f0f` |
 | Primary text | `#100f0f` | `#cecdc3` |
-| Muted text | `#878580` | `#9f9d96` |
+| Muted text | `#6f6e69` | `#9f9d96` |
 | Link text and underline | `#bc5215` | `#da702c` |
 | Link hover and focus text | `#9d4310` | `#ec8b49` |
 | Keyboard focus outline | `#9d4310` | `#ec8b49` |
